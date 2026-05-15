@@ -1,4 +1,4 @@
-[1_smart_contract_analysis_README.md](https://github.com/user-attachments/files/27794234/1_smart_contract_analysis_README.md)
+
 # Smart Contract Vulnerability Analysis — ERC-20 Token Contract
 
 > **Scope:** Manual static analysis of a sample ERC-20 token contract for common Solidity vulnerabilities  
